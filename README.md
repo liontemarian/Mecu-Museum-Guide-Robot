@@ -2,7 +2,7 @@
 
 **Mecu** is a mecanum-wheel robot that guides visitors through a museum. It recognizes exhibits through its camera and tells their story out loud, using a **local LLM** — no cloud required.
 
-> Team project developed for the **25h@USV** hackathon (team PatriNet). This repository contains my latest version of the code.  
+> Team project developed for the `25h@USV` hackathon (team PatriNet). This repository contains my latest version of the code.  
 > Original team repository: [Denis-Lionte/25h-PatriNet](https://github.com/Denis-Lionte/25h-PatriNet)
 
 ## How it works
